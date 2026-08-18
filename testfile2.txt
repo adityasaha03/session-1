@@ -7,10 +7,21 @@ dev A
 A
 3) editing files
 4) commit
-5) push
+5) push branch A
 
 A [ 2 ] 
 
 B C [1]
 
 6) pull 
+
+A x
+b y
+c z
+d k
+
+x
+y
+z
+k
+
