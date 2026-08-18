@@ -4,7 +4,7 @@ dev A
 1) creating repo
 2) cloning repo [ abc ]
 
-
+A
 3) editing files
 4) commit
 5) push
@@ -12,3 +12,5 @@ dev A
 A [ 2 ] 
 
 B C [1]
+
+6) pull 
