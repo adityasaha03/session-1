@@ -1,1 +1,14 @@
 hello world 2
+
+dev A
+1) creating repo
+2) cloning repo [ abc ]
+
+
+3) editing files
+4) commit
+5) push
+
+A [ 2 ] 
+
+B C [1]
